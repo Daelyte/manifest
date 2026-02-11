@@ -40,7 +40,7 @@
     "@oclif/core": "^4",
     "@oclif/plugin-help": "^6",
     "@oclif/plugin-plugins": "^5",
-    "axios": "^1.9.0",
+    "axios": "^1.13.5",
     "chalk": "^5.4.1",
     "fs": "^0.0.1-security",
     "jsonc-parser": "^3.3.1",
